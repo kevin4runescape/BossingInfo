@@ -654,6 +654,13 @@ public class KphPlugin extends Plugin
     //gets the killtime of the last kill as displayed in the chat and if selected calls for the banking time to be calculated
     public int bossKillTime()
     {
+        if(message.contains("Subdued in "))
+        {
+            message = message.substring(message.indexOf("Subdued in "));
+            timeMessage = message;
+            return 0;
+        }
+
         //FIGHT DURATION CHAT IDENTIFIER, FOR BOSSESS WHO OUTPUT IN THAT FORMAT.
         if(message.contains("Fight duration:"))
         {

@@ -49,6 +49,7 @@ enum KphBossInfo
     MAGGOT_KING("Maggot King", ItemID.MAGGOT_MARQUESS, 1, -1, 0, "Your Maggot King kill count is:"),
     BRUTUS("Brutus", ItemID.BEEF, 1, -1, 0, "Your Brutus kill count is:"),
     MAD_ANGEL("Mad Angel", ItemID.AGGY, 1, -1, 0, "Your Mad Angel kill count is:"),
+    TEMPOROSS("Tempoross", ItemID.TINY_TEMPOR, 1, -1, 1, "Your Tempoross kill count is:"),
 
     DUKE_SUCELLUS("Duke Sucellus",ItemID.BARON,1,-1,0,"Your Duke Sucellus kill count is:"),
     VARDORVIS("Vardorvis",ItemID.BUTCH,1,-1,0,"Your Vardorvis kill count is:"),
@@ -189,6 +190,7 @@ enum KphBossInfo
         timeMessages.add("Tombs of Amascut: Expert Mode total completion time:");
         timeMessages.add("Tombs of Amascut total completion time:");//normal mode
         timeMessages.add("Colosseum duration:");
+        timeMessages.add("Subdued in ");
     }
 
     static
